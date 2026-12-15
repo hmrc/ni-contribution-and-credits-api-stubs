@@ -24,5 +24,4 @@ final case class NICCRequestPayload(dateOfBirth: LocalDate)
 
 object NICCRequestPayload {
   implicit val format: OFormat[NICCRequestPayload] = Json.format[NICCRequestPayload]
-
 }
